@@ -1,0 +1,52 @@
+{
+  "name": "n8n-nodes-zadarma-app",
+  "version": "0.1.0",
+  "description": "This node allows you to connect n8n with Zadarma API",
+  "license": "MIT",
+  "homepage": "https://zadarma.com/support/api",
+  "keywords": ["n8n-community-node-package"],
+  "author": {
+    "name": "Zadarma",
+    "url": "https://zadarma.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zadarma/n8n-nodes-zadarma"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix"
+  },
+  "files": ["dist"],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": ["dist/credentials/ZadarmaApi.credentials.js"],
+    "nodes": [
+      "dist/nodes/Zadarma/Zadarma.node.js",
+      "dist/nodes/Zadarma/ZadarmaTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "*",
+    "@types/node": "^25.0.9",
+    "eslint": "9.32.0",
+    "n8n-workflow": "^1.120.6",
+    "prettier": "3.6.2",
+    "release-it": "^19.0.4",
+    "typescript": "^5.9.2"
+  },
+  "main": "dist/index.js",
+  "dependencies": {
+    "form-data": "^4.0.0",
+    "jssha": "^3.3.1",
+    "md5": "^2.3.0",
+    "zod": "^3.25.67"
+  },
+  "engines": { "node": "20.x" },
+  "type": "commonjs",
+  "overrides": { "change-case": "4.1.2" }
+}
