@@ -1,10 +1,12 @@
 {
   "name": "n8n-nodes-zadarma-app",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "This node allows you to connect n8n with Zadarma API",
   "license": "MIT",
   "homepage": "https://zadarma.com/support/api",
-  "keywords": ["n8n-community-node-package"],
+  "keywords": [
+    "n8n-community-node-package"
+  ],
   "author": {
     "name": "Zadarma",
     "url": "https://zadarma.com"
@@ -20,11 +22,15 @@
     "lint": "n8n-node lint",
     "lint:fix": "n8n-node lint --fix"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "n8n": {
     "n8nNodesApiVersion": 1,
     "strict": true,
-    "credentials": ["dist/credentials/ZadarmaApi.credentials.js"],
+    "credentials": [
+      "dist/credentials/ZadarmaApi.credentials.js"
+    ],
     "nodes": [
       "dist/nodes/Zadarma/Zadarma.node.js",
       "dist/nodes/Zadarma/ZadarmaTrigger.node.js"
@@ -46,7 +52,11 @@
     "md5": "^2.3.0",
     "zod": "^3.25.67"
   },
-  "engines": { "node": "20.x" },
+  "engines": {
+    "node": "20.x"
+  },
   "type": "commonjs",
-  "overrides": { "change-case": "4.1.2" }
+  "overrides": {
+    "change-case": "4.1.2"
+  }
 }
