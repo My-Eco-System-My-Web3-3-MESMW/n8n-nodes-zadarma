@@ -34,7 +34,7 @@ export async function zadarmaApiRequest(
 	try {
 		return this.helpers.httpRequestWithAuthentication.call(
 			this,
-			'zadarmaCredentials',
+			'zadarmaApi',
 			options,
 		);
 	} catch (error) {
