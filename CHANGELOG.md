@@ -1,3 +1,7 @@
+## [0.1.4] - 2026-05-18
+### Publishing process fix
+- Publishing process corrections
+
 ## [0.1.3] - 2026-05-18
 ### Lint check changes update. Instruction addon
 - this.continueOnFail() for proper error handling was added
