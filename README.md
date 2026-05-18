@@ -16,6 +16,11 @@ This node allows you to connect n8n with Zadarma API to automate lead management
 
 In n8n:
 
+1. Go to Settings -> Community nodes -> Install.
+2. Find the app by npm Package Name "n8n-nodes-zadarma-app"
+
+After install:
+
 1. Credentials → Create New → Zadarma
 2. Enter API Key + Secret from https://my.zadarma.com/marketplace/
 3. Add Zadarma node to workflow

@@ -20,6 +20,7 @@ export class ZadarmaTrigger implements INodeType {
 		icon: { light: 'file:icons/zadarma.svg', dark: 'file:icons/zadarma.dark.svg' },
 		group: ['trigger'],
 		version: 1,
+		subtitle: '={{$parameter["webhook"]}}',
 		description: 'Receives Zadarma webhooks',
 		defaults: {
 			name: 'Zadarma Trigger',
@@ -66,8 +67,8 @@ export class ZadarmaTrigger implements INodeType {
 				name: 'environment',
 				type: 'options',
 				options: [
-					{ name: 'Test', value: 'test' },
 					{ name: 'Production', value: 'production' },
+					{ name: 'Test', value: 'test' },
 				],
 				default: 'test',
 			},
