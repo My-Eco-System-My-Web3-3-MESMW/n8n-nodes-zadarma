@@ -1,3 +1,7 @@
+## [0.1.5] - 2026-05-18
+### Publishing process fix
+- Removed unused runtime dependencies to meet n8n verification requirements.
+
 ## [0.1.4] - 2026-05-18
 ### Publishing process fix
 - Publishing process corrections

@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-zadarma-app",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "This node allows you to connect n8n with Zadarma API",
   "license": "MIT",
   "homepage": "https://zadarma.com/support/api",
@@ -48,12 +48,6 @@
     "typescript": "^5.9.2"
   },
   "main": "dist/index.js",
-  "dependencies": {
-    "form-data": "^4.0.0",
-    "jssha": "^3.3.1",
-    "md5": "^2.3.0",
-    "zod": "^3.25.67"
-  },
   "engines": {
     "node": ">=20"
   },
