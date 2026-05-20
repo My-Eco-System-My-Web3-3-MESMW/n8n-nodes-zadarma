@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-zadarma-app",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "This node allows you to connect n8n with Zadarma API",
   "license": "MIT",
   "homepage": "https://zadarma.com/support/api",
@@ -47,12 +47,12 @@
     "release-it": "^19.0.4",
     "typescript": "^5.9.2"
   },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
   "main": "dist/index.js",
   "engines": {
     "node": ">=20"
   },
-  "type": "commonjs",
-  "overrides": {
-    "change-case": "4.1.2"
-  }
+  "type": "commonjs"
 }

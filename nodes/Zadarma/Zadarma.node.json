@@ -6,30 +6,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://github.com/org/repo#credentials"
+				"url": "https://github.com/zadarma/n8n-nodes-zadarma"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://github.com/org/repo"
-			}
-		]
-	},
-	"n8n": {
-		"nodes": [
-			{
-				"name": "Zadarma/Zadarma.node.js",
-				"type": "node"
-			},
-			{
-				"name": "Zadarma/ZadarmaTrigger.node.js",
-				"type": "trigger"
-			}
-		],
-		"credentials": [
-			{
-				"name": "Zadarma/ZadarmaApi.credentials.js",
-				"type": "credentials"
+				"url": "https://github.com/zadarma/n8n-nodes-zadarma"
 			}
 		]
 	}
